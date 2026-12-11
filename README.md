@@ -1,39 +1,69 @@
-📌 Project Overview
+<p align="center">
+  <img src="assets/healthyyou-etl-banner.svg" alt="HealthyYou SSIS ETL and Business Intelligence" width="100%">
+</p>
 
-This repository contains an end-to-end Business Intelligence (BI) and ETL (Extract, Transform, Load) solution developed using SQL Server Integration Services (SSIS) for HealthyYou.
-The pipeline extracts data from multiple heterogeneous sources—SQL Server, Microsoft Excel, and Flat Files (.csv / .txt)—applies custom SQL queries and data cleansing rules, and loads the unified dataset into a centralized SQL Server Data Warehouse for reporting and decision-making.
+<h1 align="center">HealthyYou SSIS ETL &amp; Data Warehouse</h1>
 
-🏗️ ETL Architecture Workflow
+<p align="center">
+  An end-to-end Business Intelligence and ETL project concept built with SQL Server Integration Services.
+</p>
 
-Show Code
+<p align="center">
+  <a href="https://github.com/AJGN-karma/ssis-sql-server-tsql-etl-business-intelligence-data-warehousing-data-integration">View this repository</a>
+</p>
 
-🛠️ Tools & Technologies Used
+## Project overview
 
-• ETL Tool: SQL Server Integration Services (SSIS) / Visual Studio (SSDT)
-• Database Engine: Microsoft SQL Server & SQL Server Management Studio (SSMS)
-• Query Language: T-SQL (Joins, Aggregations, Filtering, Stored Procedures)
-• Data Sources: Relational Tables (SQL Server), Excel Workbooks (.xlsx), Flat Files (.csv, .txt)
+HealthyYou brings together data from SQL Server, Microsoft Excel workbooks, and CSV/TXT flat files. The SSIS workflow extracts and standardizes records, applies data cleansing and enrichment, and loads the results into a SQL Server data warehouse for reporting and analysis.
 
-✨ Key Features
+## ETL architecture
 
-• Multi-Source Extraction: Connects seamlessly to SQL Server databases, Excel sheets, and delimited flat files using SSIS Connection Managers.
-• Custom SQL Data Retrieval: Uses optimized T-SQL queries inside OLE DB Source and Execute SQL Task components to filter and join source records.
-• Data Transformation & Standardization: Handles NULL values, converts data types (DT_WSTR, DT_I4, DT_DBDATE), removes duplicates, and enriches records using Lookup and Derived Column transformations.
-• Error Handling & Auditing: Routes malformed or rejected records to dedicated error log tables/files using Conditional Split and error outputs.
+```mermaid
+flowchart LR
+    SQL[(SQL Server)] --> EX[Extract]
+    XLS[Excel workbooks] --> EX
+    CSV[CSV / TXT files] --> EX
+    EX --> TR[Transform & standardize<br/>type conversion · NULL handling<br/>deduplication · lookup]
+    TR -->|Valid rows| WH[(SQL Server data warehouse)]
+    TR -->|Rejected rows| ERR[(Error logs / files)]
+    WH --> BI[Reporting & business intelligence]
+```
 
-📂 Repository Structure
+## Features
 
-Show Code
+- **Multi-source extraction:** SQL Server, Excel, and delimited flat files through SSIS Connection Managers.
+- **Custom retrieval:** T-SQL queries in OLE DB Source and Execute SQL Task components for filtering and joins.
+- **Data standardization:** NULL handling, type conversion, duplicate removal, and enrichment with Lookup and Derived Column transformations.
+- **Error handling and auditing:** Conditional Split and error outputs route malformed or rejected rows to dedicated logs or files.
 
-🚀 How to Run This Project
+## Tools and technologies
 
-1. Clone the Repository:bash
-git clone https://github.com/YOUR-USERNAME/HealthyYou-SSIS-ETL-Pipeline.git
-Use code with caution.
-2. Set Up the Database:
-	• Open SQL Server Management Studio (SSMS) and run the scripts inside the SQL_Scripts/ folder to create the source and destination tables.
-3. Configure Connection Managers:
-	• Open the .sln file in Visual Studio (with SQL Server Integration Services extension).
-	• Update the SQL Server, Excel, and Flat File Connection Managers to point to your local server and file paths.
-4. Execute the Package:
-	• Right-click the main .dtsx package and select Execute Package to run the ETL pipeline.
+| Area | Technologies |
+| --- | --- |
+| ETL | SQL Server Integration Services (SSIS), Visual Studio / SSDT |
+| Database | Microsoft SQL Server, SQL Server Management Studio (SSMS) |
+| Query language | T-SQL: joins, aggregations, filters, stored procedures |
+| Inputs | SQL Server tables, `.xlsx` workbooks, `.csv` / `.txt` files |
+
+## Getting started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/AJGN-karma/ssis-sql-server-tsql-etl-business-intelligence-data-warehousing-data-integration.git
+cd ssis-sql-server-tsql-etl-business-intelligence-data-warehousing-data-integration
+```
+
+### 2. Prepare your environment
+
+Install SQL Server and SSMS, plus Visual Studio with the SQL Server Integration Services Projects extension. Prepare the source files and database objects required by your ETL workflow.
+
+### 3. Configure and run
+
+Open the SSIS solution/package in Visual Studio, update its SQL Server, Excel, and Flat File Connection Managers for your environment, then execute the package. Run the project's SQL setup scripts first if they are present.
+
+> **Repository contents:** At present, this repository contains this README and its banner image. Add the `.sln` / `.dtsx` package, SQL setup scripts, and any sample input files to make the ETL workflow runnable from a fresh clone.
+
+## Repository
+
+[AJGN-karma/ssis-sql-server-tsql-etl-business-intelligence-data-warehousing-data-integration](https://github.com/AJGN-karma/ssis-sql-server-tsql-etl-business-intelligence-data-warehousing-data-integration)
