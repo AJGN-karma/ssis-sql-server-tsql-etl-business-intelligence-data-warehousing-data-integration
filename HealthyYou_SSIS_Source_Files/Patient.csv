@@ -1,0 +1,22 @@
+PatientId,PatientName,Gender,Disease,DateOfBirth,PhoneNumber
+10001, Raman Chandrashekar ,M,Anemia,1971-08-21,030-007-4321
+10002,Albert Goldberg,Male,Diabetes,1966-03-03,5555-4729
+10003,Tarawum Naaz ,F,Arthritis,1956-04-04,5555-3932
+10004,Singhania MK,M,Cough,1989-06-11,171-555-7788
+10005,Charles Wirelet ,Male,Fever,1989-01-01,092-112-3465
+10006,NINN Shirish Agate,M,Polio,2001-03-18,062-108-460
+10007,Yogeshwar Bachupally ,Male,Arthritis,1962-04-04,886-015-31
+10008,Charlotte Beckinsale ,F,Diabetes,1994-04-12,915-552-282
+10009,Patient 10009,F,Cough,1980-05-10,555-1009
+10010,Patient 10010,M,Fever,1978-06-15,555-1010
+10011,Patient 10011,M,Cough,1982-07-20,555-1011
+10012,Patient 10012,F,Body Ache,1975-08-25,555-1012
+10013,Allison Williams,F,Anemia,1988-09-09,555-1013
+10014,N. Sirisha Naidu,F,Fracture,1990-10-10,555-1014
+10015,Sandeep Maroli Kini,M,Diabetes,1985-11-11,555-1015
+10016,Manjunath Nagappa,M,Cough,1984-12-12,555-1016
+10017,Sophie Brown,F,Diabetes,1991-01-13,555-1017
+10018,Hima Bindu Venkata,F,Anemia,1987-02-14,555-1018
+10019,Phunsuk Wangdu,M,Fracture,1983-03-15,555-1019
+10020,Priyanka Badjatiya,F,Fever,1989-04-16,555-1020
+10021,Ho-Shi-Zong,M,Anemia,1981-05-17,555-1021
