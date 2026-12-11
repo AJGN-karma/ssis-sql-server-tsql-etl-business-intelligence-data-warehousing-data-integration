@@ -1,0 +1,9 @@
+MedicineId,ItemName,UnitPrice,Disease,ExpiryDate
+M001, Avayatin ,Rs.123.75,Anemia,2014-10-20
+M002,Aquasure,Rs.90.00,Diabetes,2012-09-25
+M003, Acerint ,Rs.94.50,Arthritis,2016-02-04
+M004,Instadril ,Rs.49.50,Cough,2014-09-05
+M005, Antidrome,Rs.54.00,Fever,2013-07-03
+M006, Bendrigin ,Rs.81.00,Polio,2015-08-03
+M007,Nitacine ,Rs.63.00,Body Ache,2016-04-05
+M008, Mutacine,Rs.126.00,Fracture,2012-08-06
